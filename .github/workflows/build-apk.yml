@@ -100,13 +100,13 @@ jobs:
           test -f "$WORK/stage/lib/libSPIRV-Tools-shared.so"
           test -f "$WORK/stage/python/bin/nxpack_worker"
 
-      - name: Build Peanuts Native APK
+      - name: Build Peanut Nightly APK
         working-directory: android/app
         run: |
           set -euo pipefail
           ./gradlew \
             -PnxApp=peanuts \
-            -PnxAppId=nightly \\
+            -PnxAppId=nightly \
             -PnxLabel="Peanut Nightly" \
             -PnxPackStage="$NX_PACK_STAGE" \
             apk \
